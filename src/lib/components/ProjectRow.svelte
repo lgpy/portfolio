@@ -23,7 +23,7 @@
 		{@render children?.()}
 	</div>
 	<nav class="links" aria-label="{project.name} links">
-		{#if project.site}<a href={project.site}>site</a>{/if}
+		{#if project.site}<a href={project.site} data-portal>site</a>{/if}
 		<a href={project.code}>code</a>
 	</nav>
 </article>

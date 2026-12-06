@@ -3,6 +3,7 @@
 	import LaUtils from '#lib/eggs/LaUtils.svelte';
 	import Tabbyfin from '#lib/eggs/Tabbyfin.svelte';
 	import { GOLD, hone, vandal } from '#lib/eggs/state.svelte.js';
+	import Portal from '#lib/portal/Portal.svelte';
 	import { projects } from '#lib/projects.js';
 
 	const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
@@ -48,6 +49,8 @@
 		<span>lgpy.dev</span>
 	</footer>
 </div>
+
+<Portal />
 
 <style>
 	.page {

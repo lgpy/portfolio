@@ -31,6 +31,7 @@ export const projects: Project[] = [
 		short: 'Android app for family caregivers',
 		tags: ['kotlin', 'android'],
 		accent: '#8fd0a8',
+		site: 'https://family-care.lgpy.dev',
 		code: 'https://github.com/lgpy/family-care'
 	},
 	{
